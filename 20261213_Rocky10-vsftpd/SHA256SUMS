@@ -1,0 +1,5 @@
+d8d7a4cf9fc8e39c139813f034ac3fea816bc1f8fd69550f332ad14d431072bc *config/etc/vsftpd/ftpusers
+32e68d6ce03381dc4f3735017d7f54236a2cbaacc91d4644dfab63977a4a3ae9 *config/etc/vsftpd/user_list
+fa52b7c07f7499930bbd5fdd890b3828d55250bfa39361837944f6236408e0f6 *config/etc/vsftpd/vsftpd.conf
+8a1c9443d962bf16976529020865f6166f1379f81938c84a3ca76b7385d10f58 *config/etc/vsftpd/vsftpd_conf_migrate.sh
+9d3e75b47cd2a4d7c258f0ca9480e1395f4381eae6462322705730b1ea0b34e5 *rpms/vsftpd-3.0.5-13.el10.x86_64.rpm
